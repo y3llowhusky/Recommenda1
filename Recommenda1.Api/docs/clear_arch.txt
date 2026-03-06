@@ -1,0 +1,30 @@
+* Domínio (Domain) - O Coração
+
+Onde residem as Entidades e Regras de Negócio puras.
+
+-----
+
+* Aplicação (Application) - O Cérebro
+
+Contém os Casos de Uso (Use Cases) da aplicação. Ela coordena o fluxo de dados.
+
+-----
+
+* Infraestrutura (Infraestructure) - As Ferramentas
+
+Implementa as interfaces definidas no Domínio ou Aplicação.
+
+-----
+
+* Apresentação / API - A Porta de entrada do sistema
+
+Como o usuário interage com o sistema.
+
+-----
+
+Analogia com restaurante
+
+Salão (Cliente) - API
+Garçom - Application
+Chef - Domain
+Forno - Infraestrutura

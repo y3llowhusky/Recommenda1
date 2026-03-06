@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ayn+uOwrk8A=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\shhit\\Desktop\\fiap\\.net\\Recommenda1\\Recommenda1.Api\\Recommenda1.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\shhit\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "C:\\Users\\shhit\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
